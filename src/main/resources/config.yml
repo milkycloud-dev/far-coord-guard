@@ -1,0 +1,15 @@
+# Absolute |X| or |Z| above this is treated as unsafe.
+# Keep it a little outside the world border so normal play never hits it.
+max-abs-xz: 4500.0
+
+# Where to send players when clamped. If x and z are both near 0, the world spawn X/Z is used.
+safe-spawn:
+  world: world
+  x: 0.5
+  y: 80.0
+  z: 0.5
+
+# Also stop walking or flying past the limit, not only teleports and logins.
+clamp-on-move: true
+
+deny-message: "§cКоординаты слишком далеко, возврат в безопасную зону (защита от краша чанков)."

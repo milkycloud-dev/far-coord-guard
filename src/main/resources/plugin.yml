@@ -1,0 +1,8 @@
+name: FarCoordGuard
+version: 1.0.0
+main: com.notebuns.farcoordguard.FarCoordGuard
+api-version: '1.21'
+author: milkycloud-dev
+website: https://github.com/milkycloud-dev/far-coord-guard
+description: Clamps far/NaN coordinates on login and teleport to prevent chunk-load server crashes.
+folia-supported: false
