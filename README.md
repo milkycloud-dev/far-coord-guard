@@ -67,6 +67,7 @@ The comparison also showed that the original jar had been compiled against an in
 ### Known limitations
 
 - The limit is one square for every world. There is no per-world setting.
+- The early login hook looks for `com.destroystokyo.paper.event.player.PlayerSpawnLocationEvent`. Newer cores, Youer 1.21.1 among them, no longer ship it; there the check runs right after join.
 - The Y coordinate is not checked.
 - The move check runs on every `PlayerMoveEvent`. It is two comparisons, cheap, but it does run on every step.
 - Vehicles and passengers are not handled separately; they are covered only through the teleport events.
@@ -130,6 +131,7 @@ FarCoordGuard задаёт жёсткий квадратный предел по
 ### Известные ограничения
 
 - Предел один квадрат на все миры, настройки по мирам нет.
+- Ранний перехват входа ищет `com.destroystokyo.paper.event.player.PlayerSpawnLocationEvent`. В новых ядрах, включая Youer 1.21.1, этого класса уже нет, и там проверка идёт сразу после входа.
 - Координата Y не проверяется.
 - Проверка движения идёт на каждом `PlayerMoveEvent`. Это два сравнения, дёшево, но на каждый шаг.
 - Транспорт и пассажиры отдельно не обрабатываются, их покрывают только события телепорта.
