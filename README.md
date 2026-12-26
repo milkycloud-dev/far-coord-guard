@@ -1,3 +1,5 @@
+> **Source-Available Portfolio (All Rights Reserved)** — Source code is publicly visible solely for technical portfolio review and authorship verification (milkydev.xyz / Inflexus.world). Copying, compiling for deployment, running on third-party servers, redistribution, and AI/LLM-assisted adaptation are prohibited. [Full terms](https://inflexus.world/abuse).
+
 <p align="center"><img src="assets/icon.png" width="128" height="128" alt="FarCoordGuard icon"></p>
 
 <h1 align="center">FarCoordGuard</h1>
@@ -6,7 +8,6 @@
 
 <p align="center">
   <a href="https://github.com/milkycloud-dev/far-coord-guard/actions/workflows/build.yml"><img src="https://github.com/milkycloud-dev/far-coord-guard/actions/workflows/build.yml/badge.svg" alt="Build"></a>
-  <a href="https://github.com/milkycloud-dev/far-coord-guard/releases/latest"><img src="https://img.shields.io/github/v/release/milkycloud-dev/far-coord-guard" alt="Release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-proprietary-lightgrey" alt="License: proprietary"></a>
 </p>
 
@@ -39,12 +40,6 @@ A position is unsafe when X or Z is `NaN`, infinite, or its absolute value is ab
 - Java 21
 - Bukkit, Spigot or Paper API 1.21. Paper and hybrid cores built on it get the earlier login hook.
 
-### Installation
-
-1. Download `far-coord-guard-<version>.jar` from [Releases](https://github.com/milkycloud-dev/far-coord-guard/releases) and put it into `plugins/`.
-2. Start the server and set `max-abs-xz` in `plugins/FarCoordGuard/config.yml` a little outside your world border.
-3. Restart.
-
 ### Configuration
 
 | Key | Default | Meaning |
@@ -53,10 +48,6 @@ A position is unsafe when X or Z is `NaN`, infinite, or its absolute value is ab
 | `safe-spawn.world`, `x`, `y`, `z` | `world`, `0.5`, `80.0`, `0.5` | where corrected players go; with X and Z near 0 the world spawn X and Z are used, and its Y as well if `y` is 0 or less |
 | `clamp-on-move` | `true` | also stop walking or flying past the limit |
 | `deny-message` | Russian text | message shown to the player on every correction |
-
-### Releases
-
-Every tag `v*` is built by GitHub Actions from this source and published in [Releases](../../releases). The build log of each release is public, so every jar can be traced to its commit.
 
 ### Source history
 
@@ -74,7 +65,8 @@ The comparison also showed that the original jar had been compiled against an in
 
 ### License
 
-Proprietary, all rights reserved. Official release binaries may be run unmodified on servers you operate. Copying, modifying or redistributing the code or the binaries requires written permission. Full terms: [LICENSE](LICENSE).
+View only. See [LICENSE](LICENSE) and [upstream notices](NOTICE-PATCHES.md).
+
 
 <a id="русский"></a>
 
@@ -103,12 +95,6 @@ FarCoordGuard задаёт жёсткий квадратный предел по
 - Java 21
 - API Bukkit, Spigot или Paper 1.21. На Paper и гибридных ядрах на его основе работает более ранний перехват входа.
 
-### Установка
-
-1. Скачать `far-coord-guard-<версия>.jar` из [Releases](https://github.com/milkycloud-dev/far-coord-guard/releases) и положить в `plugins/`.
-2. Запустить сервер и выставить `max-abs-xz` в `plugins/FarCoordGuard/config.yml` чуть дальше границы мира.
-3. Перезапустить сервер.
-
 ### Настройки
 
 | Ключ | По умолчанию | Назначение |
@@ -117,10 +103,6 @@ FarCoordGuard задаёт жёсткий квадратный предел по
 | `safe-spawn.world`, `x`, `y`, `z` | `world`, `0.5`, `80.0`, `0.5` | куда отправлять игроков; если X и Z около 0, берутся X и Z точки спавна мира, а если `y` 0 или меньше, то и её Y |
 | `clamp-on-move` | `true` | останавливать и ходьбу или полёт за предел |
 | `deny-message` | текст на русском | сообщение игроку при каждой поправке |
-
-### Релизы
-
-Каждый тег `v*` собирается из этих исходников в GitHub Actions и публикуется в [Releases](../../releases). Лог сборки каждого релиза открыт, так что любой jar можно сверить с его коммитом.
 
 ### История исходников
 
@@ -138,4 +120,4 @@ FarCoordGuard задаёт жёсткий квадратный предел по
 
 ### Лицензия
 
-Проприетарная, все права защищены. Официальные сборки из релизов можно запускать без изменений на своих серверах. Копировать, изменять и распространять код или сборки можно только с письменного разрешения. Полный текст: [LICENSE](LICENSE).
+Только для ознакомления. См. [условия](LICENSE) и [права авторов исходных компонентов](NOTICE-PATCHES.md).

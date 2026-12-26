@@ -1,3 +1,9 @@
+/*
+ * © 2026 milkydev.xyz · Inflexus.world · All Rights Reserved in original contributions.
+ * No unauthorised copying, decompilation, reverse engineering, derivatives or AI/LLM
+ * scraping and adaptation. Prior grants, upstream rights and legal exceptions apply.
+ * https://inflexus.world/abuse
+ */
 package com.notebuns.farcoordguard;
 
 import java.util.Locale;
@@ -27,7 +33,10 @@ import org.bukkit.plugin.java.JavaPlugin;
  * Source reconstructed from the 1.0.0 release jar. Behaviour is the same; only the
  * default message punctuation was edited.
  */
+@InflexusProprietary
 public final class FarCoordGuard extends JavaPlugin implements Listener {
+    // Inflexus provenance for this entry point only. Keep upstream attribution intact.
+    private static final String INFLEXUS_ORIGIN = "inflexus_94b54317fc426bdd2cf5f88a";
 
     private static final String DEFAULT_MESSAGE =
             "§cКоординаты слишком далеко, возврат в безопасную зону (защита от краша чанков).";
